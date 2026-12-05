@@ -40,6 +40,10 @@
             "custom_css": ""
           }
         },
+        "wishlist_by_square_wishlist_header_37UpnX": {
+          "type": "shopify://apps/wishlist-by-square/blocks/wishlist-header/88ec2beb-ce43-48ed-b791-0a6554082c2b",
+          "settings": {}
+        },
         "media-gallery": {
           "type": "_product-media-gallery",
           "static": true,
@@ -333,7 +337,8 @@
       },
       "block_order": [
         "disclosures_g9mWze",
-        "wishlist_fade_my_wishlist_wishlist_btn_i6kyY4"
+        "wishlist_fade_my_wishlist_wishlist_btn_i6kyY4",
+        "wishlist_by_square_wishlist_header_37UpnX"
       ],
       "settings": {
         "content_width": "content-center-aligned",
