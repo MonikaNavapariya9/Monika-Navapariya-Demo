@@ -104,11 +104,6 @@
     "variant_button_width": "equal-width-buttons",
     "content_for_index": [],
     "blocks": {
-      "17370010407503379518": {
-        "type": "shopify://apps/wishlist-by-square/blocks/app-embed/88ec2beb-ce43-48ed-b791-0a6554082c2b",
-        "disabled": false,
-        "settings": {}
-      },
       "510531138717759615": {
         "type": "shopify://apps/wishlist-fade-my-wishlist/blocks/wishlist-collection/019df433-6d2f-75cc-9433-af8cf264ff4b",
         "disabled": true,
@@ -129,6 +124,11 @@
           "count_text_color": "#ffffff",
           "disable_header_icon": false
         }
+      },
+      "17370010407503379518": {
+        "type": "shopify://apps/wishlist-by-square/blocks/app-embed/88ec2beb-ce43-48ed-b791-0a6554082c2b",
+        "disabled": true,
+        "settings": {}
       }
     },
     "color_palette": {
